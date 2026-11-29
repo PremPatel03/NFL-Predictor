@@ -28,43 +28,43 @@ Instead of relying on static season averages or manual spreadsheets, the system 
 ## Where to See the Latest Predictions
 
 <!-- LIVE_PICKS_START -->
-*Last automatically updated: **2026-11-25 05:43 UTC***
+*Last automatically updated: **2026-11-29 22:53 UTC***
 
 ### Current Slate: Game Picks & Vegas +EV Edges
 
 | Matchup | Kickoff | Pick | Win Prob | Vegas Edge | Signal | Weather |
 | --- | --- | --- | --- | --- | --- | --- |
-| TEN @ JAX | 2026-11-29 1:00 PM ET | JAX (-1120) | 82.5% | -5.6% | Market Aligned | 68°F • Wind 3 mph |
-| NO @ CIN | 2026-11-29 1:00 PM ET | CIN (-588) | 79.2% | -2.9% | Market Aligned | 52°F • Wind 9 mph |
-| PHI @ DAL | 2026-11-26 4:30 PM ET | DAL (-471) | 73.9% | -5.4% | Market Aligned | 50°F • Wind 14 mph |
-| GB @ LA | 2026-11-25 8:00 PM ET | LA (-134) | 73.4% | +18.3% |  +EV Value | Dome / Indoor (70°F) |
-| NE @ LAC | 2026-11-29 4:05 PM ET | NE (-104) | 69.6% | +20.6% |  +EV Value | Dome / Indoor (70°F) |
-| ATL @ MIN | 2026-11-29 1:00 PM ET | MIN (-321) | 64.2% | -9.1% | Market Aligned | Dome / Indoor (70°F) |
-| BAL @ HOU | 2026-11-29 1:00 PM ET | HOU (-311) | 63.8% | -8.9% | Market Aligned | 76°F • Wind 11 mph |
-| SEA @ SF | 2026-11-29 4:25 PM ET | SF (-179) | 63.7% | +2.0% |  Slight Edge | 63°F • Wind 10 mph • Precip 63% |
-| CHI @ DET | 2026-11-26 1:00 PM ET | DET (102) | 61.7% | +14.2% |  +EV Value | Dome / Indoor (70°F) |
-| LV @ CLE | 2026-11-29 8:20 PM ET | CLE (-219) | 59.0% | -6.9% | Market Aligned | 46°F • Wind 13 mph • Precip 58% |
-| WAS @ ARI | 2026-11-29 4:25 PM ET | WAS (-337) | 58.1% | -16.0% | Market Aligned | 74°F • Wind 5 mph |
-| KC @ BUF | 2026-11-26 8:20 PM ET | BUF (-149) | 56.8% | -0.7% | Market Aligned | 34°F • Wind 17 mph • Precip 96% |
-| NYJ @ MIA | 2026-11-29 1:00 PM ET | NYJ (-195) | 56.5% | -7.1% | Market Aligned | 77°F • Wind 10 mph |
-| DEN @ PIT | 2026-11-27 3:00 PM ET | DEN (-197) | 55.4% | -8.3% | Market Aligned | 39°F • Wind 12 mph • Precip 73% |
-| CAR @ TB | 2026-11-30 8:15 PM ET | TB (-155) | 54.9% | -3.5% | Market Aligned | 70°F • Wind 4 mph |
-| NYG @ IND | 2026-11-29 1:00 PM ET | NYG (-303) | 53.1% | -19.2% | Market Aligned | 45°F • Wind 5 mph • Precip 56% |
+| TEN @ JAX | 2026-11-29 1:00 PM ET | JAX (-1040) | 83.6% | -3.9% | Market Aligned | 66°F • Wind 4 mph |
+| NO @ CIN | 2026-11-29 1:00 PM ET | CIN (-490) | 79.3% | -0.6% | Market Aligned | 46°F • Wind 9 mph • Precip 100% |
+| PHI @ DAL | 2026-11-26 4:30 PM ET | DAL (-451) | 72.9% | -5.8% | Market Aligned | Dome / Indoor (70°F) |
+| GB @ LA | 2026-11-25 8:00 PM ET | LA (-137) | 72.8% | +17.3% |  +EV Value | Dome / Indoor (70°F) |
+| ATL @ MIN | 2026-11-29 1:00 PM ET | MIN (-316) | 65.3% | -7.7% | Market Aligned | Dome / Indoor (70°F) |
+| BAL @ HOU | 2026-11-29 1:00 PM ET | HOU (-302) | 64.2% | -8.0% | Market Aligned | Dome / Indoor (70°F) |
+| SEA @ SF | 2026-11-29 4:25 PM ET | SF (-102) | 63.6% | +15.0% |  +EV Value | 67°F • Wind 10 mph |
+| KC @ BUF | 2026-11-26 8:20 PM ET | BUF (-156) | 60.2% | +1.7% |  Slight Edge | 34°F • Wind 14 mph • Precip 100% |
+| CHI @ DET | 2026-11-26 1:00 PM ET | DET (-101) | 59.1% | +10.8% |  +EV Value | Dome / Indoor (70°F) |
+| LV @ CLE | 2026-11-29 8:20 PM ET | CLE (-261) | 59.1% | -10.4% | Market Aligned | 47°F • Wind 13 mph • Precip 87% |
+| WAS @ ARI | 2026-11-29 4:25 PM ET | WAS (-310) | 58.9% | -13.8% | Market Aligned | 74°F • Wind 3 mph |
+| NE @ LAC | 2026-11-29 4:05 PM ET | NE (-178) | 58.1% | -3.4% | Market Aligned | Dome / Indoor (70°F) |
+| NYJ @ MIA | 2026-11-29 1:00 PM ET | NYJ (-304) | 55.7% | -16.5% | Market Aligned | 78°F • Wind 9 mph |
+| CAR @ TB | 2026-11-30 8:15 PM ET | TB (-170) | 54.8% | -5.7% | Market Aligned | 63°F • Wind 5 mph |
+| NYG @ IND | 2026-11-29 1:00 PM ET | NYG (-232) | 54.6% | -12.5% | Market Aligned | Dome / Indoor (70°F) |
+| DEN @ PIT | 2026-11-27 3:00 PM ET | DEN (-239) | 54.3% | -13.5% | Market Aligned | 38°F • Wind 13 mph • Precip 52% |
 
 ### Top 10 Anytime Touchdown Leaders
 
 | Player | Pos | Matchup | Anytime TD % | Fair Odds |
 | --- | --- | --- | --- | --- |
-| Jahmyr Gibbs | RB | DET vs. CHI | 78.0% | -355.0 |
-| James Cook | RB | BUF vs. KC | 63.4% | -173.0 |
+| Jahmyr Gibbs | RB | DET vs. CHI | 83.3% | -501.0 |
+| Javonte Williams | RB | DAL vs. PHI | 70.0% | -233.0 |
+| James Cook | RB | BUF vs. KC | 68.0% | -213.0 |
 | Chuba Hubbard | RB | CAR vs. TB | 62.7% | -168.0 |
 | Bucky Irving | RB | TB vs. CAR | 61.7% | -161.0 |
-| Kenneth Walker III | RB | KC vs. BUF | 60.0% | -150.0 |
-| Javonte Williams | RB | DAL vs. PHI | 58.5% | -141.0 |
-| Christian McCaffrey | RB | SF vs. SEA | 55.8% | -126.0 |
-| CeeDee Lamb | WR | DAL vs. PHI | 55.0% | -122.0 |
-| Bhayshul Tuten | RB | JAX vs. TEN | 53.8% | -117.0 |
-| Puka Nacua | WR | LA vs. GB | 52.9% | -113.0 |
+| Blake Corum | RB | LA vs. GB | 58.8% | -143.0 |
+| Bijan Robinson | RB | ATL vs. MIN | 54.9% | -122.0 |
+| D'Andre Swift | RB | CHI vs. DET | 53.9% | -117.0 |
+| CeeDee Lamb | WR | DAL vs. PHI | 53.5% | -115.0 |
+| Puka Nacua | WR | LA vs. GB | 53.0% | -113.0 |
 <!-- LIVE_PICKS_END -->
 
 * **Interactive Web App :** **[nfl-predictor-prem.streamlit.app](https://nfl-predictor-prem.streamlit.app/)** — Browse weekly game picks, inspect full head-to-head offensive breakdowns, search any player, and view live season accuracy metrics.
