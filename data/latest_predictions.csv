@@ -1,17 +1,15 @@
 gameday,gametime,time_slot,away_team,home_team,spread_line,total_line,predicted_winner,pick_ml_str,pick_ml,win_confidence,vegas_pick_prob,model_edge,ev_flag,weather_summary,temp_f,wind_mph,weather_alert,home_win_prob,away_win_prob
-2026-11-29,1:00 PM ET,Sun 1:00 PM,TEN,JAX,13.5,47.5,JAX,-1040,-1040.0,83.6,87.5,-3.9,Market Aligned,66°F • Wind 4 mph,66.0,4.0,Normal,83.6,16.4
-2026-11-29,1:00 PM ET,Sun 1:00 PM,NO,CIN,9.5,47.5,CIN,-490,-490.0,79.3,79.9,-0.6,Market Aligned,46°F • Wind 9 mph • Precip 100%,46.0,9.0,Rain/Snow (100%),79.3,20.7
-2026-11-26,4:30 PM ET,Thu Night,PHI,DAL,8.5,49.5,DAL,-451,-451.0,72.9,78.7,-5.8,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,72.9,27.1
-2026-11-25,8:00 PM ET,Wednesday,GB,LA,2.5,43.5,LA,-137,-137.0,72.8,55.5,17.3, +EV Value,Dome / Indoor (70°F),70.0,0.0,Indoor,72.8,27.2
-2026-11-29,1:00 PM ET,Sun 1:00 PM,ATL,MIN,6.5,41.5,MIN,-316,-316.0,65.3,73.0,-7.7,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,65.3,34.7
-2026-11-29,1:00 PM ET,Sun 1:00 PM,BAL,HOU,6.5,47.5,HOU,-302,-302.0,64.2,72.2,-8.0,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,64.2,35.8
-2026-11-29,4:25 PM ET,Sun 4:00 PM,SEA,SF,-1.5,40.5,SF,-102,-102.0,63.6,48.6,15.0, +EV Value,67°F • Wind 10 mph,67.0,10.0,Normal,63.6,36.4
-2026-11-26,8:20 PM ET,Thu Night,KC,BUF,3.0,46.5,BUF,-156,-156.0,60.2,58.5,1.7, Slight Edge,34°F • Wind 14 mph • Precip 100%,34.0,14.0,Rain/Snow (100%),60.2,39.8
-2026-11-26,1:00 PM ET,Thu Night,CHI,DET,-1.5,56.5,DET,-101,-101.0,59.1,48.3,10.8, +EV Value,Dome / Indoor (70°F),70.0,0.0,Indoor,59.1,40.9
-2026-11-29,8:20 PM ET,Sun Night,LV,CLE,6.0,37.5,CLE,-261,-261.0,59.1,69.5,-10.4,Market Aligned,47°F • Wind 13 mph • Precip 87%,47.0,13.0,Rain/Snow (87%),59.1,40.9
-2026-11-29,4:25 PM ET,Sun 4:00 PM,WAS,ARI,-6.0,41.5,WAS,-310,-310.0,58.9,72.7,-13.8,Market Aligned,74°F • Wind 3 mph,74.0,3.0,Normal,41.1,58.9
-2026-11-29,4:05 PM ET,Sun 4:00 PM,NE,LAC,-3.0,36.5,NE,-178,-178.0,58.1,61.5,-3.4,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,41.9,58.1
-2026-11-29,1:00 PM ET,Sun 1:00 PM,NYJ,MIA,-6.5,39.5,NYJ,-304,-304.0,55.7,72.2,-16.5,Market Aligned,78°F • Wind 9 mph,78.0,9.0,Normal,44.3,55.7
-2026-11-30,8:15 PM ET,Mon Night,CAR,TB,3.0,43.5,TB,-170,-170.0,54.8,60.5,-5.7,Market Aligned,63°F • Wind 5 mph,63.0,5.0,Normal,54.8,45.2
-2026-11-29,1:00 PM ET,Sun 1:00 PM,NYG,IND,-4.5,41.5,NYG,-232,-232.0,54.6,67.1,-12.5,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,45.4,54.6
-2026-11-27,3:00 PM ET,Friday,DEN,PIT,-4.5,36.5,DEN,-239,-239.0,54.3,67.8,-13.5,Market Aligned,38°F • Wind 13 mph • Precip 52%,38.0,13.0,Rain/Snow (52%),45.7,54.3
+2026-12-06,4:05 PM ET,Sun 4:00 PM,MIA,DEN,16.5,36.5,DEN,-1380,-1380.0,78.6,89.6,-11.0,Market Aligned,39°F • Wind 11 mph • Precip 46%,39.0,11.0,Normal,78.6,21.4
+2026-12-06,1:00 PM ET,Sun 1:00 PM,DET,ATL,-5.5,54.5,DET,-247,-247.0,74.0,68.4,5.6, +EV Value,73°F • Wind 11 mph • Precip 42%,73.0,11.0,Normal,26.0,74.0
+2026-12-06,1:00 PM ET,Sun 1:00 PM,SF,NYG,-6.5,46.5,SF,-315,-315.0,73.7,72.9,0.8, Slight Edge,50°F • Wind 10 mph,50.0,10.0,Normal,26.3,73.7
+2026-12-06,1:00 PM ET,Sun 1:00 PM,CIN,CLE,-7.0,42.5,CIN,-354,-354.0,73.0,75.0,-2.0,Market Aligned,57°F • Wind 16 mph,57.0,16.0,High Wind (16 mph),27.0,73.0
+2026-12-06,1:00 PM ET,Sun 1:00 PM,LAC,TB,6.0,41.5,TB,-292,-292.0,66.9,71.6,-4.7,Market Aligned,85°F • Wind 10 mph,85.0,10.0,Normal,66.9,33.1
+2026-12-03,8:15 PM ET,Thu Night,KC,LA,-1.5,43.5,LA,-108,-108.0,63.2,49.8,13.4, +EV Value,Dome / Indoor (70°F),70.0,0.0,Indoor,63.2,36.8
+2026-12-06,4:25 PM ET,Sun 4:00 PM,CAR,MIN,7.0,44.5,MIN,-316,-316.0,62.7,73.0,-10.3,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,62.7,37.3
+2026-12-06,1:00 PM ET,Sun 1:00 PM,GB,NO,-5.5,43.5,GB,-278,-278.0,62.5,70.7,-8.2,Market Aligned,Dome / Indoor (70°F),70.0,0.0,Indoor,37.5,62.5
+2026-12-06,4:25 PM ET,Sun 4:00 PM,BUF,NE,-8.5,44.5,BUF,-478,-478.0,60.8,79.5,-18.7,Market Aligned,40°F • Wind 6 mph,40.0,6.0,Normal,39.2,60.8
+2026-12-06,1:00 PM ET,Sun 1:00 PM,WAS,TEN,-3.5,43.5,WAS,-212,-212.0,59.6,65.3,-5.7,Market Aligned,70°F • Wind 15 mph • Precip 97%,70.0,15.0,High Wind (15 mph),40.4,59.6
+2026-12-07,8:15 PM ET,Mon Night,DAL,SEA,6.5,51.5,SEA,-289,-289.0,58.9,71.4,-12.5,Market Aligned,46°F • Wind 4 mph,46.0,4.0,Normal,58.9,41.1
+2026-12-06,4:05 PM ET,Sun 4:00 PM,PHI,ARI,-4.5,38.5,PHI,-216,-216.0,54.1,65.7,-11.6,Market Aligned,62°F • Wind 4 mph,62.0,4.0,Normal,45.9,54.1
+2026-12-06,1:00 PM ET,Sun 1:00 PM,JAX,CHI,3.0,44.5,CHI,-164,-164.0,52.2,59.7,-7.5,Market Aligned,48°F • Wind 13 mph • Precip 92%,48.0,13.0,Rain/Snow (92%),52.2,47.8
+2026-12-06,8:20 PM ET,Sun Night,HOU,PIT,-2.5,37.5,PIT,+114,114.0,50.7,45.0,5.7, +EV Value,61°F • Wind 13 mph • Precip 97%,61.0,13.0,Rain/Snow (97%),50.7,49.3
