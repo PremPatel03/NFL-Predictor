@@ -1,0 +1,331 @@
+player_display_name,position,team,opponent,stat_type,proj_yards,ceiling_75,td_prob,fair_td_odds
+Jared Goff,QB,DET,TEN,Pass Yards,279.4,315.1,,
+Brock Purdy,QB,SF,LA,Pass Yards,260.4,296.1,,
+Patrick Mahomes,QB,KC,CIN,Pass Yards,257.1,292.8,,
+Caleb Williams,QB,CHI,MIA,Pass Yards,249.9,285.7,,
+C.J. Stroud,QB,HOU,WAS,Pass Yards,248.0,283.8,,
+Bryce Young,QB,CAR,NO,Pass Yards,247.9,283.7,,
+Jordan Love,QB,GB,BUF,Pass Yards,244.4,280.2,,
+Joe Burrow,QB,CIN,KC,Pass Yards,242.5,278.3,,
+Cam Ward,QB,TEN,DET,Pass Yards,242.5,278.3,,
+Josh Allen,QB,BUF,GB,Pass Yards,237.0,272.7,,
+Kirk Cousins,QB,MIN,NE,Pass Yards,235.5,271.2,,
+Jacoby Brissett,QB,BAL,TB,Pass Yards,235.2,270.9,,
+Bo Nix,QB,DEN,NYJ,Pass Yards,227.7,263.4,,
+Trevor Lawrence,QB,JAX,PIT,Pass Yards,225.3,261.0,,
+Baker Mayfield,QB,TB,BAL,Pass Yards,222.9,258.6,,
+Deshaun Watson,QB,CLE,ATL,Pass Yards,220.1,255.8,,
+Matthew Stafford,QB,LA,SF,Pass Yards,217.5,253.2,,
+Sam Darnold,QB,SEA,NYG,Pass Yards,216.1,251.8,,
+Joe Milton III,QB,PHI,IND,Pass Yards,210.7,246.5,,
+Jayden Daniels,QB,WAS,HOU,Pass Yards,208.5,244.2,,
+Fernando Mendoza,QB,LV,LAC,Pass Yards,208.0,243.7,,
+Geno Smith,QB,NYJ,DEN,Pass Yards,206.5,242.3,,
+Justin Herbert,QB,LAC,LV,Pass Yards,204.9,240.7,,
+Aaron Rodgers,QB,PIT,JAX,Pass Yards,202.9,238.6,,
+Daniel Jones,QB,IND,PHI,Pass Yards,198.3,234.1,,
+Spencer Rattler,QB,NO,CAR,Pass Yards,196.3,232.0,,
+Marcus Mariota,QB,WAS,HOU,Pass Yards,194.8,230.5,,
+J.J. McCarthy,QB,NYG,SEA,Pass Yards,189.7,225.4,,
+DJ Uiagalelei,QB,LAC,LV,Pass Yards,189.3,225.0,,
+Tommy DeVito,QB,NE,MIN,Pass Yards,185.0,220.7,,
+Shedeur Sanders,QB,CLE,ATL,Pass Yards,182.8,218.6,,
+Kyle McCord,QB,MIA,CHI,Pass Yards,179.1,214.8,,
+Mason Rudolph,QB,PIT,JAX,Pass Yards,174.3,210.0,,
+Andy Dalton,QB,ATL,CLE,Pass Yards,170.8,206.5,,
+Justin Jefferson,WR,MIN,NE,Rec Yards,94.2,106.0,43.0,+133
+Ja'Marr Chase,WR,CIN,KC,Rec Yards,90.1,102.0,44.1,+127
+DeVonta Smith,WR,PHI,IND,Rec Yards,84.7,96.5,40.4,+147
+Jaxon Smith-Njigba,WR,SEA,NYG,Rec Yards,81.5,93.3,36.5,+174
+Amon-Ra St. Brown,WR,DET,TEN,Rec Yards,76.9,88.8,43.6,+129
+Carnell Tate,WR,TEN,DET,Rec Yards,75.4,87.2,37.0,+171
+Parker Washington,WR,JAX,PIT,Rec Yards,73.6,85.5,39.3,+155
+Matthew Golden,WR,GB,BUF,Rec Yards,72.6,84.4,37.4,+167
+Drake London,WR,ATL,CLE,Rec Yards,71.0,82.9,28.0,+257
+Chris Olave,WR,NO,CAR,Rec Yards,69.7,81.5,25.6,+291
+Zay Flowers,WR,BAL,TB,Rec Yards,68.5,80.4,34.4,+191
+Tetairoa McMillan,WR,CAR,NO,Rec Yards,68.4,80.2,36.0,+178
+Jakobi Meyers,WR,JAX,PIT,Rec Yards,66.2,78.0,31.2,+220
+Rome Odunze,WR,CHI,MIA,Rec Yards,65.2,77.1,42.0,+138
+Mike Evans,WR,SF,LA,Rec Yards,61.0,72.9,31.7,+215
+Garrett Wilson,WR,NYJ,DEN,Rec Yards,60.9,72.8,25.2,+297
+Christian Watson,WR,GB,BUF,Rec Yards,59.1,71.0,33.9,+195
+Ladd McConkey,WR,LAC,LV,Rec Yards,58.2,70.0,24.0,+316
+Harold Fannin Jr.,TE,CLE,ATL,Rec Yards,57.2,69.0,24.7,+306
+Nico Collins,WR,HOU,WAS,Rec Yards,56.3,68.1,27.8,+260
+Emeka Egbuka,WR,TB,BAL,Rec Yards,55.7,67.5,23.8,+321
+Khalil Shakir,WR,BUF,GB,Rec Yards,53.9,65.7,31.5,+217
+Caleb Douglas,WR,MIA,CHI,Rec Yards,53.8,65.7,17.0,+487
+Pat Bryant,WR,DEN,NYJ,Rec Yards,53.7,65.5,28.6,+249
+DJ Moore,WR,BUF,GB,Rec Yards,53.4,65.3,27.3,+266
+Malik Nabers,WR,NYG,SEA,Rec Yards,53.0,64.9,19.7,+407
+Keenan Allen,WR,SF,LA,Rec Yards,51.2,63.0,28.7,+248
+Josh Downs,WR,KC,CIN,Rec Yards,51.0,62.9,26.2,+282
+Tyler Warren,TE,IND,PHI,Rec Yards,49.4,61.2,19.8,+405
+Luther Burden III,WR,CHI,MIA,Rec Yards,49.4,61.2,30.1,+232
+Stefon Diggs,WR,WAS,HOU,Rec Yards,49.2,61.1,22.3,+349
+George Kittle,TE,SF,LA,Rec Yards,49.1,60.9,32.9,+204
+Jameson Williams,WR,DET,TEN,Rec Yards,49.1,60.9,33.7,+197
+Sam LaPorta,TE,DET,TEN,Rec Yards,49.1,60.9,30.6,+227
+Adonai Mitchell,WR,NYJ,DEN,Rec Yards,48.8,60.6,21.3,+369
+Tee Higgins,WR,CIN,KC,Rec Yards,48.7,60.6,29.8,+236
+Jalen Coker,WR,CAR,NO,Rec Yards,48.7,60.6,27.7,+260
+DK Metcalf,WR,PIT,JAX,Rec Yards,48.4,60.3,17.2,+480
+KC Concepcion,WR,CLE,ATL,Rec Yards,48.1,60.0,25.2,+296
+Rashee Rice,WR,KC,CIN,Rec Yards,47.5,59.3,25.3,+295
+Malachi Fields,WR,NYG,SEA,Rec Yards,47.2,59.0,18.6,+438
+Travis Kelce,TE,KC,CIN,Rec Yards,46.5,58.4,26.3,+280
+Antonio Williams,WR,WAS,HOU,Rec Yards,46.5,58.3,22.2,+350
+Jaylen Waddle,WR,DEN,NYJ,Rec Yards,45.5,57.3,23.2,+330
+Isaiah Likely,TE,NYG,SEA,Rec Yards,45.4,57.2,20.4,+391
+Mack Hollins,WR,NE,MIN,Rec Yards,45.2,57.0,17.9,+457
+T.J. Hockenson,TE,MIN,NE,Rec Yards,44.3,56.2,24.1,+315
+Devaughn Vele,WR,NO,CAR,Rec Yards,43.7,55.6,20.5,+387
+Michael Mayer,TE,LV,LAC,Rec Yards,43.3,55.2,22.0,+355
+Makai Lemon,WR,PHI,IND,Rec Yards,42.9,54.8,21.5,+365
+Deebo Samuel Sr.,WR,SF,LA,Rec Yards,42.8,54.7,36.3,+175
+Tre Tucker,WR,LV,LAC,Rec Yards,42.5,54.3,21.1,+374
+Chig Okonkwo,TE,WAS,HOU,Rec Yards,42.2,54.1,19.3,+419
+Xavier Hutchinson,WR,HOU,WAS,Rec Yards,41.5,53.4,22.9,+336
+Konata Mumpfield,WR,LA,SF,Rec Yards,41.5,53.4,17.4,+476
+DeMario Douglas,WR,NE,MIN,Rec Yards,40.5,52.4,18.1,+452
+Tank Dell,WR,HOU,WAS,Rec Yards,40.5,52.3,21.9,+356
+Chimere Dike,WR,TEN,DET,Rec Yards,40.1,51.9,20.3,+393
+Tre Harris,WR,LAC,LV,Rec Yards,40.1,51.9,16.9,+493
+Darius Cooper,WR,PHI,IND,Rec Yards,39.9,51.8,20.2,+394
+Jordan Addison,WR,MIN,NE,Rec Yards,39.7,51.5,20.7,+384
+Courtland Sutton,WR,DEN,NYJ,Rec Yards,39.3,51.2,19.3,+419
+Chris Godwin Jr.,WR,TB,BAL,Rec Yards,38.6,50.4,17.2,+481
+Jordyn Tyson,WR,NO,CAR,Rec Yards,38.2,50.0,17.3,+477
+Marvin Harrison Jr.,WR,HOU,WAS,Rec Yards,37.9,49.8,21.9,+358
+Dalton Kincaid,TE,BUF,GB,Rec Yards,37.7,49.5,24.3,+312
+Ted Hurst III,WR,TB,BAL,Rec Yards,37.5,49.4,17.7,+463
+Cade Otton,TE,TB,BAL,Rec Yards,37.1,48.9,18.3,+448
+Jack Bech,WR,LV,LAC,Rec Yards,35.6,47.5,19.7,+408
+Jerry Jeudy,WR,CLE,ATL,Rec Yards,35.2,47.1,19.2,+421
+Romeo Doubs,WR,NE,MIN,Rec Yards,35.2,47.0,17.5,+471
+Xavier Worthy,WR,KC,CIN,Rec Yards,35.1,46.9,20.6,+386
+Josh Cameron,WR,JAX,PIT,Rec Yards,35.0,46.8,20.7,+383
+AJ Barner,TE,SEA,NYG,Rec Yards,34.7,46.6,24.5,+309
+Denzel Boston,WR,CLE,ATL,Rec Yards,34.6,46.5,17.1,+485
+Elic Ayomanor,WR,TEN,DET,Rec Yards,33.8,45.6,19.1,+424
+Kalif Raymond,WR,CHI,MIA,Rec Yards,33.5,45.4,21.7,+360
+Jahmyr Gibbs,RB,DET,TEN,Rec Yards,33.4,40.8,81.5,-441
+Hunter Henry,TE,NE,MIN,Rec Yards,32.6,44.5,16.8,+496
+Brenton Strange,TE,JAX,PIT,Rec Yards,32.6,44.5,20.3,+393
+Kyle Pitts,TE,ATL,CLE,Rec Yards,32.4,44.3,15.6,+540
+Ashton Jeanty,RB,LV,LAC,Rec Yards,32.1,39.5,41.1,+143
+Jalen Nailor,WR,LV,LAC,Rec Yards,32.0,43.8,17.8,+462
+Treylon Burks,WR,WAS,HOU,Rec Yards,32.0,43.8,18.1,+453
+Christian McCaffrey,RB,SF,LA,Rec Yards,32.0,39.3,59.7,-148
+Cooper Kupp,WR,SEA,NYG,Rec Yards,31.3,43.1,19.6,+409
+Rashod Bateman,WR,BAL,TB,Rec Yards,31.2,43.0,18.6,+438
+Mark Andrews,TE,BAL,TB,Rec Yards,31.1,43.0,18.8,+433
+Xavier Restrepo,WR,TEN,DET,Rec Yards,31.1,43.0,16.2,+519
+Andrei Iosivas,WR,CIN,KC,Rec Yards,31.0,42.9,18.6,+438
+Rashid Shaheed,WR,SEA,NYG,Rec Yards,30.9,42.8,17.5,+470
+Darren Waller,TE,CAR,NO,Rec Yards,30.8,42.6,22.5,+345
+Jordan Watkins,WR,SF,LA,Rec Yards,30.4,42.3,22.3,+349
+Germie Bernard,WR,PIT,JAX,Rec Yards,30.1,42.0,14.0,+615
+Kayshon Boutte,WR,HOU,WAS,Rec Yards,29.5,41.3,20.9,+378
+Tyler Higbee,TE,LA,SF,Rec Yards,29.4,41.2,15.7,+536
+Van Jefferson,WR,WAS,HOU,Rec Yards,29.4,41.2,16.4,+511
+Darnell Mooney,WR,NYG,SEA,Rec Yards,29.2,41.1,14.4,+593
+Quentin Johnston,WR,LAC,LV,Rec Yards,29.0,40.8,15.1,+563
+Bijan Robinson,RB,ATL,CLE,Rec Yards,28.7,36.1,50.2,-101
+Mason Taylor,TE,NYJ,DEN,Rec Yards,28.5,40.3,16.2,+516
+Tucker Kraft,TE,GB,BUF,Rec Yards,28.2,40.1,19.4,+415
+Dallas Goedert,TE,PHI,IND,Rec Yards,27.9,39.8,18.4,+442
+Keon Coleman,WR,BUF,GB,Rec Yards,27.9,39.8,18.4,+444
+Eli Raridon,TE,NE,MIN,Rec Yards,27.7,39.6,17.2,+482
+Tommy Tremble,TE,CAR,NO,Rec Yards,27.3,39.2,20.4,+389
+Elijah Moore,WR,PHI,IND,Rec Yards,27.2,39.0,17.0,+489
+Isaac TeSlaa,WR,DET,TEN,Rec Yards,27.1,38.9,,
+Malik Washington,WR,MIA,CHI,Rec Yards,27.0,38.8,12.4,+704
+David Njoku,TE,LAC,LV,Rec Yards,26.8,38.6,15.3,+553
+Pat Freiermuth,TE,PIT,JAX,Rec Yards,26.7,38.5,15.0,+566
+Calvin Ridley,WR,TEN,DET,Rec Yards,26.6,38.5,16.1,+521
+Cyrus Allen,WR,KC,CIN,Rec Yards,26.6,38.4,18.2,+448
+Greg Dulcich,TE,MIA,CHI,Rec Yards,26.5,38.4,12.5,+702
+Chase Brown,RB,CIN,KC,Rec Yards,26.4,33.8,28.6,+250
+Max Hurleman,WR,PIT,JAX,Rec Yards,26.1,38.0,14.1,+608
+Chuba Hubbard,RB,CAR,NO,Rec Yards,25.8,33.2,68.2,-214
+Colby Parkinson,TE,LA,SF,Rec Yards,25.4,37.3,14.7,+578
+Michael Pittman,WR,PIT,JAX,Rec Yards,25.4,37.2,12.2,+720
+Anthony Gould,WR,IND,PHI,Rec Yards,25.2,37.1,,
+Chris Bell,WR,MIA,CHI,Rec Yards,24.9,36.8,12.1,+729
+Mitchell Evans,TE,CAR,NO,Rec Yards,24.5,36.3,20.3,+393
+Stephen Carlson,TE,CHI,MIA,Rec Yards,24.3,36.1,20.0,+401
+Roman Wilson,WR,PIT,JAX,Rec Yards,24.0,35.9,13.2,+660
+Jonathan Taylor,RB,IND,PHI,Rec Yards,23.9,31.3,46.3,+116
+Xavier Legette,WR,CAR,NO,Rec Yards,23.6,35.5,,
+Justice Hill,RB,BAL,TB,Rec Yards,23.6,31.0,28.4,+252
+Brian Thomas Jr.,WR,JAX,PIT,Rec Yards,23.5,35.4,16.4,+511
+Kenneth Walker III,RB,KC,CIN,Rec Yards,23.5,30.9,61.3,-158
+Emmett Johnson,RB,KC,CIN,Rec Yards,23.4,30.8,37.9,+164
+Jonah Coleman,RB,DEN,NYJ,Rec Yards,23.4,30.8,50.0,+100
+Tutu Atwell,WR,LA,SF,Rec Yards,23.1,35.0,,
+Dalton Schultz,TE,HOU,WAS,Rec Yards,22.8,34.7,17.9,+458
+Noah Fant,TE,NO,CAR,Rec Yards,22.8,34.7,15.0,+568
+Noah Gray,TE,KC,CIN,Rec Yards,22.8,34.6,18.0,+456
+Laquon Treadwell,WR,IND,PHI,Rec Yards,22.7,34.5,,
+Jauan Jennings,WR,MIN,NE,Rec Yards,22.6,34.5,15.1,+563
+Troy Franklin,WR,DEN,NYJ,Rec Yards,22.3,34.1,,
+Gunnar Helm,TE,TEN,DET,Rec Yards,22.0,33.9,14.8,+575
+Tyrell Shavers,WR,BUF,GB,Rec Yards,21.8,33.6,,
+Matthew Hibner,TE,BAL,TB,Rec Yards,21.8,33.6,,
+Rhamondre Stevenson,RB,NE,MIN,Rec Yards,21.7,29.1,35.0,+186
+Dawson Knox,TE,BUF,GB,Rec Yards,21.6,33.4,17.9,+460
+Max Klare,TE,LA,SF,Rec Yards,21.6,33.5,,
+Savion Williams,WR,GB,BUF,Rec Yards,21.2,33.1,18.7,+435
+Isaiah Williams,WR,NYJ,DEN,Rec Yards,21.1,33.0,14.3,+601
+Eli Stowers,TE,PHI,IND,Rec Yards,21.1,33.0,15.9,+528
+Marvin Mims Jr.,WR,DEN,NYJ,Rec Yards,20.9,32.7,16.7,+500
+Jalen McMillan,WR,TB,BAL,Rec Yards,20.7,32.6,,
+John Metchie III,WR,CAR,NO,Rec Yards,20.6,32.5,,
+Tony Pollard,RB,TEN,DET,Rec Yards,20.5,27.9,58.1,-139
+Kyren Williams,RB,LA,SF,Rec Yards,20.5,27.9,25.9,+286
+Mike Gesicki,TE,CIN,KC,Rec Yards,20.4,32.3,,
+Darnell Washington,TE,PIT,JAX,Rec Yards,20.3,32.2,13.7,+629
+Tai Felton,WR,MIN,NE,Rec Yards,20.3,32.1,15.8,+533
+D'Andre Swift,RB,CHI,MIA,Rec Yards,20.1,27.5,45.3,+121
+Evan Engram,TE,DEN,NYJ,Rec Yards,20.0,31.9,17.1,+486
+Kevin Coleman Jr.,WR,MIA,CHI,Rec Yards,20.0,31.8,10.3,+875
+Woody Marks,RB,HOU,WAS,Rec Yards,19.8,27.1,30.8,+224
+Kenyon Sadiq,TE,NYJ,DEN,Rec Yards,19.7,31.6,14.1,+610
+Sam Roush,TE,CHI,MIA,Rec Yards,19.7,31.5,,
+Josh Jacobs,RB,GB,BUF,Rec Yards,19.4,26.8,36.0,+178
+CJ Daniels,WR,LA,SF,Rec Yards,19.3,31.2,,
+David Montgomery,RB,HOU,WAS,Rec Yards,19.2,26.6,29.6,+238
+Daniel Bellinger,TE,TEN,DET,Rec Yards,19.1,31.0,14.5,+589
+Bucky Irving,RB,TB,BAL,Rec Yards,19.1,26.5,62.5,-167
+Zach Ertz,TE,PHI,IND,Rec Yards,19.0,30.9,,
+Breece Hall,RB,NYJ,DEN,Rec Yards,19.0,26.4,33.8,+196
+KeAndre Lambert-Smith,WR,LAC,LV,Rec Yards,18.9,30.7,,
+Austin Ekeler,RB,WAS,HOU,Rec Yards,18.9,26.3,17.7,+465
+Gavin Bartholomew,TE,MIN,NE,Rec Yards,18.6,30.4,15.3,+555
+Kimani Vidal,RB,LAC,LV,Rec Yards,18.6,25.9,17.0,+487
+Ben Sinnott,TE,WAS,HOU,Rec Yards,18.5,30.4,,
+Efton Chism III,WR,NE,MIN,Rec Yards,18.3,30.1,,
+Josh Cuevas,TE,BAL,TB,Rec Yards,18.2,30.1,,
+Ollie Gordon II,RB,MIA,CHI,Rec Yards,18.1,25.5,23.3,+329
+Aaron Jones,RB,MIN,NE,Rec Yards,18.0,25.4,29.8,+236
+Jack Endries,TE,CIN,KC,Rec Yards,17.9,29.7,,
+Jaylen Warren,RB,PIT,JAX,Rec Yards,17.9,25.2,30.2,+231
+Juwan Johnson,TE,NO,CAR,Rec Yards,17.7,29.6,,
+Derrick Henry,RB,BAL,TB,Rec Yards,17.6,25.0,44.2,+126
+Quinshon Judkins,RB,CLE,ATL,Rec Yards,17.5,24.9,30.3,+230
+Nate Boerkircher,TE,JAX,PIT,Rec Yards,17.3,29.2,,
+Mitchell Tinsley,WR,CIN,KC,Rec Yards,17.2,29.1,,
+Travis Etienne,RB,NO,CAR,Rec Yards,17.0,24.3,33.3,+200
+Bhayshul Tuten,RB,JAX,PIT,Rec Yards,17.0,24.4,43.3,+131
+Cam Skattebo,RB,NYG,SEA,Rec Yards,16.7,24.1,30.8,+225
+Blake Corum,RB,LA,SF,Rec Yards,16.5,23.9,50.9,-104
+Chris Blair,WR,ATL,CLE,Rec Yards,16.1,27.9,11.4,+775
+Michael Carter,RB,TEN,DET,Rec Yards,16.0,23.4,16.3,+515
+Zach Charbonnet,RB,SEA,NYG,Rec Yards,15.6,22.9,51.0,-104
+Zachariah Branch,WR,ATL,CLE,Rec Yards,15.5,27.4,12.0,+732
+Jadarian Price,RB,SEA,NYG,Rec Yards,14.9,22.3,25.5,+293
+Braelon Allen,RB,NYJ,DEN,Rec Yards,14.6,22.0,30.9,+224
+James Cook,RB,BUF,GB,Rec Yards,14.4,21.8,60.8,-155
+Drew Sample,TE,CIN,KC,Rec Yards,14.3,26.1,,
+Jacory Croskey-Merritt,RB,WAS,HOU,Rec Yards,14.2,21.6,32.4,+209
+Theo Johnson,TE,NYG,SEA,Rec Yards,12.9,24.7,,
+Rico Dowdle,RB,PIT,JAX,Rec Yards,12.5,19.8,14.3,+600
+Devin Singletary,RB,NYG,SEA,Rec Yards,11.0,18.3,14.4,+596
+Christian McCaffrey,RB,SF,LA,Receptions,4.1,5.0,59.7,-148
+Jahmyr Gibbs,RB,DET,TEN,Receptions,4.0,4.9,81.5,-441
+Ashton Jeanty,RB,LV,LAC,Receptions,3.9,4.8,41.1,+143
+Bijan Robinson,RB,ATL,CLE,Receptions,3.7,4.6,50.2,-101
+Chase Brown,RB,CIN,KC,Receptions,3.6,4.5,28.6,+250
+Chuba Hubbard,RB,CAR,NO,Receptions,3.4,4.3,68.2,-214
+Justice Hill,RB,BAL,TB,Receptions,3.1,4.0,28.4,+252
+Jonathan Taylor,RB,IND,PHI,Receptions,3.1,4.0,46.3,+116
+Rhamondre Stevenson,RB,NE,MIN,Receptions,3.1,4.0,35.0,+186
+Jonah Coleman,RB,DEN,NYJ,Receptions,3.1,4.0,50.0,+100
+Kenneth Walker III,RB,KC,CIN,Receptions,3.0,3.9,61.3,-158
+Emmett Johnson,RB,KC,CIN,Receptions,2.9,3.8,37.9,+164
+Ollie Gordon II,RB,MIA,CHI,Receptions,2.8,3.7,23.3,+329
+Tony Pollard,RB,TEN,DET,Receptions,2.7,3.6,58.1,-139
+Josh Jacobs,RB,GB,BUF,Receptions,2.7,3.6,36.0,+178
+Kyren Williams,RB,LA,SF,Receptions,2.7,3.6,25.9,+286
+Austin Ekeler,RB,WAS,HOU,Receptions,2.6,3.5,17.7,+465
+Breece Hall,RB,NYJ,DEN,Receptions,2.6,3.5,33.8,+196
+Bucky Irving,RB,TB,BAL,Receptions,2.6,3.5,62.5,-167
+Derrick Henry,RB,BAL,TB,Receptions,2.5,3.4,44.2,+126
+David Montgomery,RB,HOU,WAS,Receptions,2.5,3.4,29.6,+238
+D'Andre Swift,RB,CHI,MIA,Receptions,2.5,3.4,45.3,+121
+Jaylen Warren,RB,PIT,JAX,Receptions,2.5,3.4,30.2,+231
+Kimani Vidal,RB,LAC,LV,Receptions,2.5,3.4,17.0,+487
+Woody Marks,RB,HOU,WAS,Receptions,2.5,3.4,30.8,+224
+Quinshon Judkins,RB,CLE,ATL,Receptions,2.5,3.4,30.3,+230
+Aaron Jones,RB,MIN,NE,Receptions,2.4,3.3,29.8,+236
+Travis Etienne,RB,NO,CAR,Receptions,2.4,3.3,33.3,+200
+Bhayshul Tuten,RB,JAX,PIT,Receptions,2.4,3.3,43.3,+131
+Cam Skattebo,RB,NYG,SEA,Receptions,2.3,3.2,30.8,+225
+Zach Charbonnet,RB,SEA,NYG,Receptions,2.2,3.1,51.0,-104
+Blake Corum,RB,LA,SF,Receptions,2.2,3.1,50.9,-104
+Michael Carter,RB,TEN,DET,Receptions,2.1,3.1,16.3,+515
+Braelon Allen,RB,NYJ,DEN,Receptions,2.1,3.0,30.9,+224
+Jacory Croskey-Merritt,RB,WAS,HOU,Receptions,2.1,3.0,32.4,+209
+Jadarian Price,RB,SEA,NYG,Receptions,2.1,3.0,25.5,+293
+Rico Dowdle,RB,PIT,JAX,Receptions,1.9,2.9,14.3,+600
+James Cook,RB,BUF,GB,Receptions,1.9,2.8,60.8,-155
+Devin Singletary,RB,NYG,SEA,Receptions,1.7,2.6,14.4,+596
+James Cook,RB,BUF,GB,Rush Yards,92.5,108.2,60.8,-155
+Jahmyr Gibbs,RB,DET,TEN,Rush Yards,90.5,106.3,81.5,-441
+Bucky Irving,RB,TB,BAL,Rush Yards,88.7,104.4,62.5,-167
+Chuba Hubbard,RB,CAR,NO,Rush Yards,87.9,103.6,68.2,-214
+Tony Pollard,RB,TEN,DET,Rush Yards,82.2,98.0,58.1,-139
+Blake Corum,RB,LA,SF,Rush Yards,81.1,96.9,50.9,-104
+Zach Charbonnet,RB,SEA,NYG,Rush Yards,76.1,91.9,51.0,-104
+Kenneth Walker III,RB,KC,CIN,Rush Yards,75.8,91.6,61.3,-158
+Bijan Robinson,RB,ATL,CLE,Rush Yards,74.3,90.0,50.2,-101
+Jonathan Taylor,RB,IND,PHI,Rush Yards,72.9,88.6,46.3,+116
+Emanuel Wilson,RB,SEA,NYG,Rush Yards,71.2,86.9,44.1,+127
+Jonah Coleman,RB,DEN,NYJ,Rush Yards,71.1,86.9,50.0,+100
+Omarion Hampton,RB,LAC,LV,Rush Yards,68.6,84.4,35.5,+182
+Derrick Henry,RB,BAL,TB,Rush Yards,66.3,82.1,44.2,+126
+Travis Etienne,RB,NO,CAR,Rush Yards,64.7,80.5,33.3,+200
+D'Andre Swift,RB,CHI,MIA,Rush Yards,57.4,73.2,45.3,+121
+Christian McCaffrey,RB,SF,LA,Rush Yards,57.3,73.1,59.7,-148
+Rhamondre Stevenson,RB,NE,MIN,Rush Yards,56.2,72.0,35.0,+186
+Braelon Allen,RB,NYJ,DEN,Rush Yards,56.0,71.8,30.9,+224
+Jaylen Warren,RB,PIT,JAX,Rush Yards,55.7,71.4,30.2,+231
+Bhayshul Tuten,RB,JAX,PIT,Rush Yards,55.3,71.0,43.3,+131
+Quinshon Judkins,RB,CLE,ATL,Rush Yards,54.7,70.5,30.3,+230
+Audric Estime,RB,NO,CAR,Rush Yards,54.5,70.3,25.1,+298
+Saquon Barkley,RB,PHI,IND,Rush Yards,54.3,70.0,32.1,+211
+Ollie Gordon II,RB,MIA,CHI,Rush Yards,54.3,70.1,23.3,+329
+Kyle Monangai,RB,CHI,MIA,Rush Yards,53.9,69.6,37.3,+168
+Breece Hall,RB,NYJ,DEN,Rush Yards,53.1,68.9,33.8,+196
+Cam Skattebo,RB,NYG,SEA,Rush Yards,52.0,67.7,30.8,+225
+Ashton Jeanty,RB,LV,LAC,Rush Yards,49.5,65.3,41.1,+143
+Jordan Mason,RB,MIN,NE,Rush Yards,48.5,64.3,29.3,+241
+Josh Jacobs,RB,GB,BUF,Rush Yards,47.0,62.8,36.0,+178
+Woody Marks,RB,HOU,WAS,Rush Yards,46.7,62.4,30.8,+224
+Emmett Johnson,RB,KC,CIN,Rush Yards,46.2,62.0,37.9,+164
+Jacory Croskey-Merritt,RB,WAS,HOU,Rush Yards,46.1,61.9,32.4,+209
+Aaron Jones,RB,MIN,NE,Rush Yards,43.5,59.3,29.8,+236
+David Montgomery,RB,HOU,WAS,Rush Yards,43.5,59.3,29.6,+238
+Jadarian Price,RB,SEA,NYG,Rush Yards,39.0,54.7,25.5,+293
+Mike Washington Jr.,RB,LV,LAC,Rush Yards,37.9,53.7,20.4,+390
+Justice Hill,RB,BAL,TB,Rush Yards,36.9,52.7,28.4,+252
+Kyren Williams,RB,LA,SF,Rush Yards,36.4,52.2,25.9,+286
+Chase Brown,RB,CIN,KC,Rush Yards,36.2,52.0,28.6,+250
+Seth McGowan,RB,IND,PHI,Rush Yards,35.4,51.2,16.5,+507
+Samaje Perine,RB,CIN,KC,Rush Yards,34.2,50.0,23.7,+321
+Will Shipley,RB,PHI,IND,Rush Yards,32.2,47.9,17.5,+470
+Kimani Vidal,RB,LAC,LV,Rush Yards,30.8,46.6,17.0,+487
+Sione Vaki,RB,DET,TEN,Rush Yards,30.1,45.8,25.4,+294
+J.K. Dobbins,RB,DEN,NYJ,Rush Yards,29.8,45.6,16.3,+514
+Ameer Abdullah,RB,JAX,PIT,Rush Yards,29.3,45.1,20.1,+396
+Chris Rodriguez Jr.,RB,JAX,PIT,Rush Yards,27.9,43.7,22.6,+342
+Rico Dowdle,RB,PIT,JAX,Rush Yards,27.6,43.4,14.3,+600
+Kaleb Johnson,RB,GB,BUF,Rush Yards,27.0,42.8,19.1,+424
+Corey Kiner,RB,NE,MIN,Rush Yards,26.0,41.8,13.0,+672
+Austin Ekeler,RB,WAS,HOU,Rush Yards,24.3,40.1,17.7,+465
+Kaelon Black,RB,SF,LA,Rush Yards,23.5,39.3,21.2,+373
+Devin Singletary,RB,NYG,SEA,Rush Yards,21.0,36.8,14.4,+596
+Phil Mafah,RB,NYG,SEA,Rush Yards,18.6,34.4,12.7,+686
+Michael Carter,RB,TEN,DET,Rush Yards,18.3,34.1,16.3,+515
